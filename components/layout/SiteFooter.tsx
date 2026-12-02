@@ -112,6 +112,7 @@ export function SiteFooter() {
                 >
                   {site.builtBy.name}
                 </a>
+                .
               </p>
             </div>
           </div>
