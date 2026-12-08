@@ -17,7 +17,7 @@ export const site = {
   builtBy: { text: "Built and operated by", name: "Lee Enterprises Unlimited", href: "https://leeenterprisesunlimited.com" },
   legalEntity: "Investing Mastery Signals",
   // Support and contact phone number shown across the site.
-  phone: { display: "(240) 538-3463", href: "tel:+12405383463" },
+  phone: { display: "(240) 925-2609", href: "tel:+12409252609" },
   founders: ["Hunter Lee", "Aaron Wathen"],
 
   // IM logo mark (transparent PNG, 712x430) shown beside the text wordmark, and a

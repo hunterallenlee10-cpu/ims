@@ -19,7 +19,7 @@ export const contact = {
     submit: "Send message",
     sending: "Sending…",
     success: "Thanks. Your message is in. We'll reply by email within 12 to 18 hours.",
-    error: "Something went wrong and your message wasn't sent. Please try again, or call us at (240) 538-3463.",
+    error: "Something went wrong and your message wasn't sent. Please try again, or call us at (240) 925-2609.",
   },
   sidebar: {
     phoneTitle: "Phone",
